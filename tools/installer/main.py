@@ -153,7 +153,7 @@ class Installer:
         raw = self.channel.run('installer-device inspect')
         model = re.search(r'^MODEL=(.*)$', raw, re.M)
         cmdline = re.search(r'^CMDLINE=(.*)$', raw, re.M)
-        need(model and (model[1] == 'OnePlus Pad 2 Pro' or ',erhai-' in model[1]), 'Wrong tablet model')
+        need(model and (model[1] == 'OnePlus Pad 2 Pro' or ',erhai' in model[1]), 'Wrong tablet model')
         need(cmdline is not None, 'Missing bootloader identity')
         words = cmdline[1].split()
         need('oplusboot.prjname=' + CFG['project_id'] in words, 'Wrong board project ID')
