@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: BSD-2-Clause-Patent -->
 <div align="center">
 
-# 一加平板 2 Pro 运行原生 macOS
+# OPPO Pad 4 Pro 运行原生 macOS
 
 **你的下一台 Mac，何必是 Mac**
 
-一加平板 2 Pro 直接运行 macOS，支持触控、压感手写笔和磁吸键盘，骁龙 8 至尊版的 CPU 性能介于 Apple M2 与 M3 之间。
+OPPO Pad 4 Pro 直接运行 macOS，支持触控、压感手写笔和磁吸键盘，骁龙 8 至尊版的 CPU 性能介于 Apple M2 与 M3 之间。
 
 [![release](https://img.shields.io/badge/release-v0.9.0_preview-orange)](CHANGELOG.md) ![macOS](https://img.shields.io/badge/macOS-27.3-lightgrey) [![license](https://img.shields.io/badge/license-BSD--2--Clause--Patent-blue)](LICENSES/)
 
@@ -15,10 +15,10 @@
 
 > **预览版**：部分功能仍在开发中。安装会清除平板上的全部数据，请提前备份，并阅读文末的[免责声明](#免责声明)。
 
-目前支持一加平板 2 Pro（OPD2413）256 GB 与 512 GB 版本（内存 12 GB 或 16 GB）。
+本仓库面向 **OPPO Pad 4 Pro（OPD2409）512 GB / 16 GB**，已实测完成安装并从 `0.8.2` 升级到 `0.9.0`；
+上游另支持一加平板 2 Pro（OPD2413）256 GB 与 512 GB 版本（内存 12 GB 或 16 GB）。
 
-> **本仓库的额外支持**：OPPO Pad 4 Pro（OPD2409），512 GB / 16 GB 版本，已实测完成安装并从 `0.8.2` 升级到 `0.9.0`。
-> 它与一加平板 2 Pro 是同一块 erhai 板（SM8750），面板、触控、充电、背光、codec、smartpa 全部一致，
+> 两台平板是同一块 erhai 板（SM8750），面板、触控、充电、背光、codec、smartpa 全部一致，
 > 差异只有板级 project ID、产品名和 `super` 分区大 101.7 MiB。改造方法、构建与安装时遇到的问题
 > 见[OPPO Pad 4 Pro 移植与升级记录](docs/OPD2409.md)。这是社区实验，不属于上游支持的机型。
 
@@ -81,16 +81,17 @@
 如果你习惯使用 AI 编程助手，可以直接把下面这行发给它（详情见 [AI Agent 安装、升级与恢复契约](docs/AGENT-INSTALL.md)）：
 
 ```text
-请先完整阅读 https://raw.githubusercontent.com/yzddmr6/onepluspad-2pro-macos/v0.9.0/docs/AGENT-INSTALL.md，逐项向我确认机型容量（256/512 GB、12/16 GB）、安装还是无损升级、目标系统布局与自定义分区大小，确认后再帮我在当前主机构建并刷入一加平板 2 Pro 原生 macOS。
+请先完整阅读 https://raw.githubusercontent.com/lmmarisej/oppo-pad4-pro-macos/opd2409-v090/docs/AGENT-INSTALL.md，逐项向我确认机型容量（512 GB、16 GB）、安装还是无损升级、目标系统布局与自定义分区大小，确认后再帮我在当前主机构建并刷入 OPPO Pad 4 Pro 原生 macOS。
 ```
 
 **准备**
 
-- 一加平板 2 Pro（OPD2413）256 GB 或 512 GB 版本（内存 12 GB 或 16 GB），已解锁 Bootloader
+- OPPO Pad 4 Pro（OPD2409）512 GB 版本（内存 16 GB），已解锁 Bootloader；
+  一加平板 2 Pro（OPD2413）256 GB 或 512 GB 版本（内存 12 GB 或 16 GB）同样可用，但需要上表的板级改动
 - x86_64 Linux 主机（Apple Silicon Mac 暂不能构建系统盘），已安装 Docker（至少分配 8 核 CPU），预留 75 GiB 构建空间，完整要求见[构建](docs/BUILD.md)
 - Apple 账户（免费账户即可），用于从 Apple 开发者网站下载 Xcode SDK 与内核调试套件（KDK），存放位置见[构建](docs/BUILD.md)
 - USB-C 数据线
-- 本仓库[最新 Release](https://github.com/yzddmr6/onepluspad-2pro-macos/releases/latest) 的源码（`git clone --branch <版本标签>`）；`dev` 分支是开发中的版本，不用于安装
+- 本仓库的源码（`git clone --branch opd2409-v090 https://github.com/lmmarisej/oppo-pad4-pro-macos`）；上游是 [yzddmr6/onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos)，本项目派生自它
 
 > 安装将**清除平板上的全部数据**（Android、Linux、macOS），请提前备份。
 
@@ -150,7 +151,7 @@
 
 ## 致谢
 
-本项目使用了以下项目的代码或设计：UniXNU、Leo Zhang 的 UniXNU-xiaomipad8pro、Droid-VM、Mesa（Turnip）、SunUEFI，以及多个 SM8750 设备的社区移植。完整来源与许可见 [NOTICE](NOTICE)。
+本项目派生自 [yzddmr6/onepluspad-2pro-macos](https://github.com/yzddmr6/onepluspad-2pro-macos)，把它的成果移植到 OPPO Pad 4 Pro。它自身使用了以下项目的代码或设计：UniXNU、Leo Zhang 的 UniXNU-xiaomipad8pro、Droid-VM、Mesa（Turnip）、SunUEFI，以及多个 SM8750 设备的社区移植。完整来源与许可见 [NOTICE](NOTICE)。
 
 ## 许可
 
@@ -165,6 +166,6 @@
 - 解锁 Bootloader、重新分区和安装第三方系统都有风险，可能导致数据全部丢失、平板无法启动、失去保修，或带来其他损失。你需要自己判断是否接受这些风险，并在安装前自行备份。
 - 无论在什么情况下，作者和贡献者都不对因安装或使用本项目而产生的任何直接或间接损失承担责任，也不提供售后支持。
 - 不同意这些条款，请不要安装。
-- 本项目与 Apple、Qualcomm、OnePlus 都没有关联，也没有得到它们的认可。macOS 是 Apple Inc. 的商标。本仓库不包含、也不分发 Apple 的二进制文件和 macOS 系统文件；系统文件由你在本地从 Apple 获取，使用时须遵守 Apple 的软件许可协议，是否符合由你自己确认。
+- 本项目与 Apple、Qualcomm、OPPO、OnePlus 都没有关联，也没有得到它们的认可。macOS 是 Apple Inc. 的商标。本仓库不包含、也不分发 Apple 的二进制文件和 macOS 系统文件；系统文件由你在本地从 Apple 获取，使用时须遵守 Apple 的软件许可协议，是否符合由你自己确认。
 
 </details>

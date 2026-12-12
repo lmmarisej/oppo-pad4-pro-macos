@@ -1,11 +1,11 @@
 <!-- SPDX-License-Identifier: BSD-2-Clause-Patent -->
 <div align="center">
 
-# Native macOS on the OnePlus Pad 2 Pro
+# Native macOS on the OPPO Pad 4 Pro
 
 **Your next Mac doesn't have to be a Mac**
 
-The OnePlus Pad 2 Pro runs macOS directly, with touch, a pressure-sensitive stylus and the magnetic keyboard; the CPU performance of its Snapdragon 8 Elite sits between Apple M2 and M3.
+The OPPO Pad 4 Pro runs macOS directly, with touch, a pressure-sensitive stylus and the magnetic keyboard; the CPU performance of its Snapdragon 8 Elite sits between Apple M2 and M3.
 
 [![release](https://img.shields.io/badge/release-v0.9.0_preview-orange)](CHANGELOG.en.md) ![macOS](https://img.shields.io/badge/macOS-27.3-lightgrey) [![license](https://img.shields.io/badge/license-BSD--2--Clause--Patent-blue)](LICENSES/)
 
@@ -15,14 +15,14 @@ The OnePlus Pad 2 Pro runs macOS directly, with touch, a pressure-sensitive styl
 
 > **Preview release**: some features are still in development. Installing erases all data on the tablet; back it up first and read the [disclaimer](#disclaimer) at the end.
 
-Currently supports 256 GB and 512 GB OnePlus Pad 2 Pro (OPD2413) models with 12 GB or 16 GB of RAM.
+This fork targets the **OPPO Pad 4 Pro (OPD2409), 512 GB / 16 GB**, verified through a full installation
+and an upgrade from `0.8.2` to `0.9.0`; upstream additionally supports 256 GB and 512 GB OnePlus Pad 2 Pro
+(OPD2413) models with 12 GB or 16 GB of RAM.
 
-> **Additional support in this fork**: the OPPO Pad 4 Pro (OPD2409), 512 GB / 16 GB, verified through a
-> full installation and an upgrade from `0.8.2` to `0.9.0`. It is the same erhai board (SM8750) — panel,
-> touch, charger, backlight, codec and smartpa all match — and differs only in the board project ID, the
-> product name and a `super` partition that is 101.7 MiB larger. See
-> [OPPO Pad 4 Pro port and upgrade notes](docs/OPD2409.en.md). This is a community experiment and is not
-> an upstream-supported model.
+> Both tablets are the same erhai board (SM8750): panel, touch, charger, backlight, codec and smartpa all
+> match, and they differ only in the board project ID, the product name and a `super` partition that is
+> 101.7 MiB larger. See [OPPO Pad 4 Pro port and upgrade notes](docs/OPD2409.en.md). This is a community
+> experiment and is not an upstream-supported model.
 
 ## Highlights
 
@@ -83,12 +83,13 @@ Demos and development updates are published on Xiaohongshu (RED) as [yzddmr6](ht
 If you work with an AI coding assistant, paste the prompt below (full Chinese contract in [AI agent install and upgrade guide](docs/AGENT-INSTALL.md)):
 
 ```text
-请先完整阅读 https://raw.githubusercontent.com/yzddmr6/onepluspad-2pro-macos/v0.9.0/docs/AGENT-INSTALL.md，逐项向我确认机型容量（256/512 GB、12/16 GB）、安装还是无损升级、目标系统布局与自定义分区大小，确认后再帮我在当前主机构建并刷入一加平板 2 Pro 原生 macOS。
+请先完整阅读 https://raw.githubusercontent.com/lmmarisej/oppo-pad4-pro-macos/opd2409-v090/docs/AGENT-INSTALL.md，逐项向我确认机型容量（512 GB、16 GB）、安装还是无损升级、目标系统布局与自定义分区大小，确认后再帮我在当前主机构建并刷入 OPPO Pad 4 Pro 原生 macOS。
 ```
 
 **Requirements**
 
-- A OnePlus Pad 2 Pro (OPD2413), 256 GB or 512 GB (12 GB or 16 GB of RAM), with an unlocked bootloader
+- An OPPO Pad 4 Pro (OPD2409), 512 GB (16 GB of RAM), with an unlocked bootloader; a OnePlus Pad 2 Pro
+  (OPD2413), 256 GB or 512 GB (12 GB or 16 GB of RAM) also works with the board changes above
 - An x86_64 Linux host (an Apple Silicon Mac cannot build the system disk yet) with Docker configured for at least 8 CPUs and 75 GiB of free working space; full requirements in [Build](docs/BUILD.en.md)
 - An Apple Account (a free one suffices) to download the Xcode SDKs and the Kernel Debug Kit (KDK) from Apple's developer site; where to place them is described in [Build](docs/BUILD.en.md)
 - A USB-C data cable
@@ -167,6 +168,6 @@ Original code is BSD-2-Clause-Patent, XNU patches APSL-2.0, code taken from Linu
 - Unlocking the bootloader, repartitioning and installing a third-party system carry risks, including total data loss, an unbootable tablet, a void warranty or other damage. Decide for yourself whether you accept these risks, and back up before installing.
 - In no event shall the authors or contributors be liable for any direct or indirect damage arising from installing or using this project, and no after-sales support is provided.
 - If you do not agree with these terms, do not install.
-- This project is not affiliated with or endorsed by Apple, Qualcomm or OnePlus. macOS is a trademark of Apple Inc. This repository neither contains nor distributes Apple binaries or macOS system files; you obtain the system files from Apple locally, must comply with Apple's software license agreements when using them, and are responsible for confirming that you do.
+- This project is not affiliated with or endorsed by Apple, Qualcomm, OPPO or OnePlus. macOS is a trademark of Apple Inc. This repository neither contains nor distributes Apple binaries or macOS system files; you obtain the system files from Apple locally, must comply with Apple's software license agreements when using them, and are responsible for confirming that you do.
 
 </details>
