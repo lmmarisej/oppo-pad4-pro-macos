@@ -591,7 +591,7 @@ disk = "/dev/sda"
 sector_bytes = 4096
 disk_sectors = 124196864
 last_usable_lba = 124196858
-userdata_first_lba = 3617586
+userdata_first_lba = 3643624
 alignment_bytes = 8388608
 android_gib = 16
 linux_root_gib = 60
@@ -601,7 +601,7 @@ macos_nvram_mib = 8
 # The macos partition holds the whole system disk (Apple's system and the Data volume in one container) and is at
 # least this large: the system with its cryptexes takes about 30 GiB.
 macos_gib = 64
-project_id = "24926"
+project_id = "24924"
 usb_vendor = "0x1d6b"
 usb_product = "0x0104"
 
@@ -699,7 +699,7 @@ type = "19BD2752-DBDE-477E-AB4E-4E5F8246FFC1"
 [[installer.protected]]
 number = 14
 first = 369388
-last = 3617585
+last = 3643623
 name = "super"
 type = "89A12DE1-5E41-4CB3-8B4C-B1441EB5DA38"
 
