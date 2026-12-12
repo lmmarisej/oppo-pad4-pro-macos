@@ -17,6 +17,13 @@ The OnePlus Pad 2 Pro runs macOS directly, with touch, a pressure-sensitive styl
 
 Currently supports 256 GB and 512 GB OnePlus Pad 2 Pro (OPD2413) models with 12 GB or 16 GB of RAM.
 
+> **Additional support in this fork**: the OPPO Pad 4 Pro (OPD2409), 512 GB / 16 GB, verified through a
+> full installation and an upgrade from `0.8.2` to `0.9.0`. It is the same erhai board (SM8750) — panel,
+> touch, charger, backlight, codec and smartpa all match — and differs only in the board project ID, the
+> product name and a `super` partition that is 101.7 MiB larger. See
+> [OPPO Pad 4 Pro port and upgrade notes](docs/OPD2409.en.md). This is a community experiment and is not
+> an upstream-supported model.
+
 ## Highlights
 
 - **Native execution**: the XNU kernel drives the hardware directly, with no virtualization layer; all eight CPU cores are enabled, with performance on par with Linux on the same device.
