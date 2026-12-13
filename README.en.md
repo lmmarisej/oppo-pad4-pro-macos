@@ -23,6 +23,10 @@ and an upgrade from `0.8.2` to `0.9.0`; upstream additionally supports 256 GB an
 > match, and they differ only in the board project ID, the product name and a `super` partition that is
 > 101.7 MiB larger. See [OPPO Pad 4 Pro port and upgrade notes](docs/OPD2409.en.md). This is a community
 > experiment and is not an upstream-supported model.
+>
+> For what to install afterwards, how to set up the terminal and how to reach the device remotely, see
+> [After installation: software, terminal and remote access](docs/POSTINSTALL.en.md) — a list of
+> suggestions, none of it required.
 
 ## Highlights
 
